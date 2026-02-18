@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TopEdge Maintenance | Perth WA</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    line-height: 1.6;
+    color: #333;
+}
+
+header {
+    background: #1f7a3e;
+    color: white;
+    padding: 20px 10%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 24px;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1598899134739-24c46f58b8b1') center/cover;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    padding: 20px;
+}
+
+.hero h2 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #2ecc71;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    margin: 10px;
+    font-weight: 600;
+}
+
+.section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.service-card {
+    background: #f4f4f4;
+    padding: 30px;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+
+form {
+    max-width: 600px;
+    margin: auto;
+    margin-top: 30px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+footer {
+    background: #1f7a3e;
+    color: white;
+    text-align: center;
+    padding: 30px;
+    margin-top: 50px;
+}
+
+@media (max-width: 768px) {
+    .hero h2 {
+        font-size: 32px;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<header>
+    <h1>TopEdge Maintenance</h1>
+    <nav>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#booking">Book</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <div>
+        <h2>Perth’s Trusted Home & Outdoor Maintenance Team</h2>
+        <p>Reliable. Affordable. Done Right the First Time.</p>
+        <a href="#booking" class="btn">Book Now</a>
+        <a href="#contact" class="btn">Get a Quote</a>
+    </div>
+</section>
+
+<section id="about" class="section">
+    <h2>About Us</h2>
+    <p>
+        TopEdge Maintenance is a local Perth business providing friendly and reliable
+        home and outdoor maintenance services. We take pride in keeping lawns sharp,
+        gardens tidy, and properties looking their best all year round.
+    </p>
+</section>
+
+<section id="services" class="section">
+    <h2>Our Services</h2>
+    <div class="services-grid">
+        <div class="service-card">Lawn Mowing</div>
+        <div class="service-card">Edging & Hedging</div>
+        <div class="service-card">Pressure Washing</div>
+        <div class="service-card">Gutter Cleaning</div>
+        <div class="service-card">Landscaping</div>
+        <div class="service-card">Garden Tidy-Ups</div>
+    </div>
+</section>
+
+<section id="booking" class="section">
+    <h2>Book a Service</h2>
+    <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="tel" placeholder="Phone Number" required>
+        <input type="email" placeholder="Email Address" required>
+        <input type="text" placeholder="Property Address">
+        <select>
+            <option>Select Service</option>
+            <option>Lawn Mowing</option>
+            <option>Edging</option>
+            <option>Hedging</option>
+            <option>Pressure Washing</option>
+            <option>Gutter Cleaning</option>
+            <option>Landscaping</option>
+        </select>
+        <textarea rows="4" placeholder="Additional Notes"></textarea>
+        <button type="submit" class="btn">Submit Booking</button>
+    </form>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>📍 Perth, Western Australia</p>
+    <p>📞 Phone: 0400 000 000</p>
+    <p>📧 Email: info@topedgemaintenance.com.au</p>
+    <p>🕒 Monday – Saturday | 7:00am – 5:00pm</p>
+</section>
+
+<footer>
+    <p>© 2026 TopEdge Maintenance | Perth WA</p>
+</footer>
+
+</body>
+</html>
